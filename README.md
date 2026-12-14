@@ -2,6 +2,7 @@
 
 <h3 align="center">Electronics & Computer Engineering Student | Aspiring Software Developer</h3>
 
+
 ### 🛠️ Languages & Technologies
 
 <p align="left">
@@ -26,10 +27,9 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheril07&layout=compact&theme=transparent&hide_border=true" height="170" />
 </p>
 
-### 📈 Contribution Activity
 ---
 
-### 🐍 Contribution Snake
+### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sheril07/sheril07/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
