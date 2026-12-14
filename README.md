@@ -1,51 +1,39 @@
-<h1 align="center">Hi, I'm Sheril 👋</h1>
+<h1 align="center">Hey there, I'm Sheril! 👋</h1>
 
-<p align="center">
-  Electronics and Computer Engineering Student | VIT Chennai
-</p>
+<h3 align="center">Electronics & Computer Engineering Student | Aspiring Software Developer</h3>
 
-<p align="center">
-  Interested in Software Development, Cloud Computing and Problem Solving.
-</p>
+### 🛠️ Languages & Technologies
 
----
-
-### About Me
-
-- 🎓 B.Tech student in Electronics and Computer Engineering.
-- 💻 Interested in software development and building practical applications.
-- ☁️ Exploring cloud computing and its applications.
-- 🧩 Practising Data Structures and Algorithms.
-- 🌱 Always learning and looking to improve my technical skills.
-
-### Technical Skills
-
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
 **Areas of Interest**
 
 - Software Development
 - Cloud Computing
-- Data Structures and Algorithms
+- Data Structures & Algorithms
 
-### GitHub Activity
+---
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sheril07&show_icons=true&hide_border=true&theme=default" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheril07&layout=compact&hide_border=true&theme=default" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sheril07&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheril07&layout=compact&theme=transparent&hide_border=true" height="170" />
 </p>
 
+### 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sheril07&theme=github-compact&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sheril07&bg_color=ffffff&color=333333&line=0969DA&point=0969DA&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Learning, building, and growing one commit at a time.</i>
+  <i>"Every commit is a step forward."</i> ✨
 </p>
